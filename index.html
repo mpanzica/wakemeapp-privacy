@@ -107,7 +107,7 @@
     <h1>Privacy Policy</h1>
 
     <p class="updated">
-        Last updated: November 10, 2026
+        Last updated: November 27, 2026
     </p>
 
     <p>
@@ -125,14 +125,18 @@
 
     <p>
         WakeMeApp does not require users to create an account
-        and does not directly collect personal information such
-        as names, email addresses, phone numbers, or location
-        data through its normal functionality.
+        and does not collect personal information such as names,
+        email addresses, or phone numbers. The optional Geo Alarm
+        feature uses your device's location, but only on your
+        device: WakeMeApp does not collect, store, or share your
+        location (see Section 3).
     </p>
 
     <p>
-        We do not currently use advertising services, analytics
-        services, or third-party tracking SDKs in the App.
+        We do not use advertising services, analytics services,
+        or tracking SDKs in the App. The App uses Google services
+        for the map and for location detection in the Geo Alarm
+        feature, as described in Section 3.
     </p>
 
     <h2>2. Alarm Information</h2>
@@ -149,7 +153,92 @@
         operation.
     </p>
 
-    <h2>3. Crash Reports and Diagnostics</h2>
+    <h2>3. Location and Geo Alarms</h2>
+
+    <p>
+        WakeMeApp offers an optional feature called Geo Alarm.
+        A Geo Alarm rings when your phone arrives at, or leaves,
+        a place that you choose on a map. The feature is off
+        unless you create a Geo Alarm.
+    </p>
+
+    <h3>3.1 What the App uses</h3>
+
+    <ul>
+        <li>
+            <strong>The place you choose.</strong> The coordinates
+            and radius of the place, and its name, are saved on
+            your device together with the alarm. They are removed
+            when you delete the alarm or uninstall the App.
+        </li>
+        <li>
+            <strong>Your device's location.</strong> To ring when
+            you arrive at or leave the place, even when the App is
+            closed or not in use, the App asks for permission to
+            access your location all the time (&ldquo;Allow all
+            the time&rdquo;), including in the background. The App
+            registers the place as a geofence with Google Play
+            services, which checks your device's position on the
+            device and notifies the App only when you cross it.
+            The App does not receive, record, or keep a history of
+            your position.
+        </li>
+        <li>
+            <strong>Showing your position on the map.</strong>
+            If you press the &ldquo;my location&rdquo; button while
+            choosing a place, the App reads your current position
+            once to centre the map. It is used only on the screen
+            and is not saved.
+        </li>
+    </ul>
+
+    <h3>3.2 What is not done</h3>
+
+    <p>
+        WakeMeApp does not collect, store, transmit, or share
+        your location, your movements, or the places you choose.
+        Location is not used for advertising, analytics, or any
+        purpose other than ringing your Geo Alarms.
+    </p>
+
+    <h3>3.3 Google services used by this feature</h3>
+
+    <ul>
+        <li>
+            <strong>Google Maps.</strong> The map is displayed
+            with the Google Maps SDK for Android. When a map is
+            shown, Google may receive technical information from
+            your device, such as its IP address, as described in
+            Google's privacy policy.
+        </li>
+        <li>
+            <strong>Address search.</strong> When you search for an
+            address, or when the App names a place you tapped on
+            the map, the text of the address or the coordinates
+            of that point are sent to the address lookup service
+            of your device (Android's geocoder), which may be
+            provided by Google or by your device's manufacturer.
+            WakeMeApp does not keep the answer except for the name
+            of the place saved with your alarm.
+        </li>
+        <li>
+            <strong>Google Play services.</strong> The geofence
+            is handled by Google Play services on your device,
+            under Google's own terms and privacy policy.
+        </li>
+    </ul>
+
+    <h3>3.4 Your control</h3>
+
+    <p>
+        You can change or withdraw the location permission at
+        any time in your device's settings. Without it, Geo
+        Alarms cannot ring and are shown as switched off, while
+        all other alarms keep working. Deleting a Geo Alarm
+        removes its place from your device.
+    </p>
+
+    <h2>4. Crash Reports and Diagnostics</h2>
 
     <p>
         WakeMeApp does not automatically send crash reports
@@ -184,7 +273,7 @@
         and improve the stability and reliability of WakeMeApp.
     </p>
 
-    <h2>4. Google Play Billing and PRO Features</h2>
+    <h2>5. Google Play Billing and PRO Features</h2>
 
     <p>
         WakeMeApp may offer optional premium features
@@ -193,7 +282,7 @@
         Google Play's Billing system.
     </p>
 
-    <h3>4.1 Payment Processing</h3>
+    <h3>5.1 Payment Processing</h3>
 
     <p>
         When you purchase a subscription or a one-time PRO
@@ -210,7 +299,7 @@
         credentials through WakeMeApp.
     </p>
 
-    <h3>4.2 Purchase Information</h3>
+    <h3>5.2 Purchase Information</h3>
 
     <p>
         In connection with purchases, Google Play may provide
@@ -240,7 +329,7 @@
         they have purchased.
     </p>
 
-    <h3>4.3 Subscriptions</h3>
+    <h3>5.3 Subscriptions</h3>
 
     <p>
         If you purchase a subscription, it may automatically
@@ -260,7 +349,7 @@
         management settings.
     </p>
 
-    <h3>4.4 One-Time Purchases</h3>
+    <h3>5.4 One-Time Purchases</h3>
 
     <p>
         WakeMeApp may also offer one-time purchases that unlock
@@ -270,7 +359,7 @@
         the time of purchase.
     </p>
 
-    <h3>4.5 Refunds and Cancellations</h3>
+    <h3>5.5 Refunds and Cancellations</h3>
 
     <p>
         Purchases, refunds, and subscription cancellations
@@ -284,7 +373,7 @@
         access to purchased PRO Features.
     </p>
 
-    <h3>4.6 Google's Privacy Policy</h3>
+    <h3>5.6 Google's Privacy Policy</h3>
 
     <p>
         Google processes payment and transaction information
@@ -313,7 +402,7 @@
         </a>
     </p>
 
-    <h2>5. How We Use Information</h2>
+    <h2>6. How We Use Information</h2>
 
     <p>
         Information voluntarily shared with us may be used to:
@@ -331,7 +420,7 @@
         for advertising purposes.
     </p>
 
-    <h2>6. Data Sharing</h2>
+    <h2>7. Data Sharing</h2>
 
     <p>
         We do not sell, rent, or trade users' personal
@@ -342,15 +431,18 @@
         Information is shared with third parties only when
         necessary to provide a service you choose to use,
         such as an email provider or sharing application
-        used to send a crash report, or Google Play
-        in connection with purchases.
+        used to send a crash report, Google Play
+        in connection with purchases, or Google services
+        that display the map and detect when you cross a
+        place in the Geo Alarm feature (see Section 3).
     </p>
 
-    <h2>7. Data Storage and Retention</h2>
+    <h2>8. Data Storage and Retention</h2>
 
     <p>
-        Alarm configuration information is handled locally
-        on your device.
+        Alarm configuration information, including the place
+        saved with a Geo Alarm, is handled locally on your
+        device. Your device's location is not stored by the App.
     </p>
 
     <p>
@@ -375,7 +467,7 @@
         requirements.
     </p>
 
-    <h2>8. Data Security</h2>
+    <h2>9. Data Security</h2>
 
     <p>
         We take reasonable measures to protect information
@@ -389,7 +481,7 @@
         or storage can be guaranteed to be completely secure.
     </p>
 
-    <h2>9. Children's Privacy</h2>
+    <h2>10. Children's Privacy</h2>
 
     <p>
         WakeMeApp is not specifically directed at children
@@ -403,7 +495,7 @@
         contact us so that we can take appropriate action.
     </p>
 
-    <h2>10. Your Privacy Rights</h2>
+    <h2>11. Your Privacy Rights</h2>
 
     <p>
         Depending on your location and applicable data
@@ -428,14 +520,14 @@
         with us.
     </p>
 
-    <h2>11. International Data Transfers</h2>
+    <h2>12. International Data Transfers</h2>
 
     <p>
-        If you voluntarily share information with us or
-        purchase PRO Features, certain information may
-        be processed by third-party service providers,
-        including Google, in countries outside your
-        country of residence.
+        If you voluntarily share information with us,
+        purchase PRO Features, or use the map of the Geo Alarm
+        feature, certain information may be processed by
+        third-party service providers, including Google,
+        in countries outside your country of residence.
     </p>
 
     <p>
@@ -444,7 +536,7 @@
         transfers of personal information.
     </p>
 
-    <h2>12. Changes to This Privacy Policy</h2>
+    <h2>13. Changes to This Privacy Policy</h2>
 
     <p>
         We may update this Privacy Policy from time to time
@@ -457,7 +549,7 @@
         an updated revision date.
     </p>
 
-    <h2>13. Contact Us</h2>
+    <h2>14. Contact Us</h2>
 
     <p>
         If you have questions, concerns, or requests
@@ -469,7 +561,7 @@
         <strong>Developer:</strong> SeventhBit<br>
         <strong>Application:</strong> WakeMeApp<br>
         <strong>Email:</strong>
-        <a href="mailto:YOUR_EMAIL_ADDRESS">
+        <a href="mailto:WakeMeApp.SeventhBit@gmail.com">
             WakeMeApp.SeventhBit@gmail.com
         </a>
     </p>
